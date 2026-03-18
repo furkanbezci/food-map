@@ -1,0 +1,40 @@
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.page-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.page-sub {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #525252;
+}
+
+.page-main {
+  padding: 0 0.25rem;
+}
+
+.page-selection {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #404040;
+}
+
+.page-loading {
+  margin: 2rem 0;
+  text-align: center;
+  color: #525252;
+  font-size: 0.95rem;
+}

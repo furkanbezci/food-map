@@ -1,0 +1,44 @@
+.wrap {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Hover React state ile değil — seçim dışında tüm harita yeniden çizilmez */
+.province {
+  fill: #e8e8e8;
+  stroke: #000000;
+  stroke-width: 0.6;
+  vector-effect: non-scaling-stroke;
+  cursor: pointer;
+  transition: fill 0.1s ease;
+}
+
+.province:hover {
+  fill: #d4d4d4;
+}
+
+.provinceSelected {
+  fill: #b8b8b8;
+}
+
+.provinceSelected:hover {
+  fill: #a8a8a8;
+}
+
+.message {
+  margin: 0;
+  padding: 2rem;
+  text-align: center;
+  color: #525252;
+  font-size: 0.95rem;
+}
